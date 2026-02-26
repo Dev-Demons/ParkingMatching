@@ -18,8 +18,6 @@ This will create a `.venv` virtual environment and install all dependencies.
 
 ## Run
 
-> **Note:** Run all commands from the folder that **contains** `parking_matching/` (one level above this folder).
-
 ```bash
 python -m main --airports JFK LGA --start 2026-02-26 --end 2026-02-27 --clear
 ```
